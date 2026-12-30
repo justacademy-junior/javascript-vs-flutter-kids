@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JavaScript vs Flutter for Kids: Website and Mobile App Development</title>
+<meta name="description" content="A fun guide for kids and parents on JavaScript vs Flutter, how websites and mobile apps are built, and which one to try first.">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;800&family=Sniglet:wght@400;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#23145c;--grape:#5b2bd9;--sun:#ffd23f;--pink:#ff6fb5;--sky:#bdebff;--mint:#2dd4a7;--white:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:500 1.06rem/1.65 Nunito,system-ui,sans-serif;color:var(--ink);background:var(--sky)}
+h1,h2,h3,.logo{font-family:Sniglet,"Comic Sans MS",cursive;line-height:1.15}
+h1{font-size:clamp(2.3rem,6vw,4.2rem)}
+h2{font-size:clamp(1.8rem,4vw,2.7rem);margin-bottom:18px}
+h3{font-size:1.4rem;margin-bottom:8px}
+a{color:var(--grape);font-weight:800}
+a:focus-visible,button:focus-visible{outline:4px solid var(--pink);outline-offset:3px}
+.wrap{width:min(1100px,92%);margin:auto}
+header{background:var(--ink);position:sticky;top:0;z-index:5}
+nav{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;padding:12px 0}
+nav a{color:var(--white);text-decoration:none}
+.logo{font-size:1.45rem;margin-right:auto;color:var(--sun)!important}
+.btn{display:inline-block;font:800 1rem Nunito,sans-serif;background:var(--sun);color:var(--ink)!important;text-decoration:none;border:3px solid var(--ink);border-radius:40px;padding:11px 22px;box-shadow:0 5px 0 var(--ink);cursor:pointer;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(3px);box-shadow:0 2px 0 var(--ink)}
+.btn.pink{background:var(--pink)}
+section{padding:70px 0}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+.hero p{margin:18px 0}
+.row{display:flex;flex-wrap:wrap;gap:14px;margin-top:8px}
+.toggle{display:flex;justify-content:center;gap:12px;margin-bottom:18px}
+.toggle button[aria-pressed=true]{background:var(--mint)}
+.screen{margin:auto;width:100%;background:var(--white);border:5px solid var(--ink);border-radius:18px;overflow:hidden;box-shadow:12px 12px 0 var(--grape);transition:width .5s,border-radius .5s}
+.screen.app{width:min(270px,100%);border-radius:44px;border-width:10px}
+.bar{background:var(--ink);color:var(--white);text-align:center;font-size:.85rem;padding:6px}
+.jar{text-align:center;padding:26px 16px}
+.stars{min-height:74px;font-size:1.7rem;word-break:break-all}
+code{display:block;background:var(--ink);color:var(--sun);padding:14px;font-size:.82rem;white-space:pre-wrap}
+.white{background:var(--white)}
+.worlds{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.card{border:4px solid var(--ink);border-radius:28px;padding:28px;background:var(--sun);box-shadow:8px 8px 0 var(--ink)}
+.card.two{background:var(--pink);border-radius:56px 28px}
+.card ul{margin:12px 0 0 20px}
+.story{background:var(--grape);color:var(--white)}
+.story .wrap{max-width:760px}
+.story p{margin-bottom:16px}
+.story a{color:var(--sun)}
+.ideas{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+.idea{background:var(--white);border:4px solid var(--ink);border-radius:24px;padding:22px;transition:transform .2s}
+.idea:hover{transform:rotate(-2deg) scale(1.03)}
+.idea b{font-size:2.6rem;display:block}
+.quiz{max-width:700px;text-align:center}
+.quiz .row{justify-content:center;margin-top:20px}
+#q{font-size:1.3rem;font-weight:800;min-height:3.3em}
+footer{background:var(--ink);color:var(--white);padding:56px 0 24px;border-top:12px solid var(--mint)}
+.foot{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:28px}
+footer a{color:var(--sun);display:block;margin-bottom:8px}
+footer small{display:block;text-align:center;margin-top:32px}
+@media(max-width:780px){.hero,.worlds{grid-template-columns:1fr}header{position:static}section{padding:48px 0}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header>
+  <nav class="wrap" aria-label="Main">
+    <a class="logo" href="#top">🚀 Click &amp; Tap Club</a>
+    <a href="#worlds">Two worlds</a>
+    <a href="#ideas">Project ideas</a>
+    <a href="#quiz">Quiz</a>
+    <a class="btn" href="https://justacademyjunior.com/free-demo" target="_blank" rel="noopener">Free demo</a>
+  </nav>
+</header>
+
+<main id="top">
+<section class="wrap hero">
+  <div>
+    <h1>Website or app? Press a button and watch the screen change!</h1>
+    <p><strong>JavaScript vs Flutter</strong> in one line: JavaScript makes websites come alive, and Flutter helps you build apps for phones.</p>
+    <p>Want to try coding for real? Join a <a href="https://justacademyjunior.com/free-demo" target="_blank" rel="noopener">free demo class</a>, then explore the <a href="https://justacademyjunior.com/courses/web-development" target="_blank" rel="noopener">web development course</a> to build your very first web page.</p>
+    <div class="row">
+      <a class="btn pink" href="https://justacademyjunior.com/free-demo" target="_blank" rel="noopener">Book my free demo</a>
+      <a class="btn" href="#quiz">Play the quiz</a>
+    </div>
+  </div>
+  <div>
+    <div class="toggle">
+      <button class="btn" id="webBtn" aria-pressed="true">🌐 Website</button>
+      <button class="btn" id="appBtn" aria-pressed="false">📱 App</button>
+    </div>
+    <div class="screen" id="screen">
+      <div class="bar" id="bar">www.my-star-jar.example</div>
+      <div class="jar">
+        <h3>My Star Jar</h3>
+        <div class="stars" id="stars" aria-live="polite">⭐</div>
+        <button class="btn" id="add">Add a star</button>
+      </div>
+      <code id="code"></code>
+    </div>
+  </div>
+</section>
+
+<section class="white" id="worlds">
+  <div class="wrap">
+    <h2>Meet the two builders</h2>
+    <div class="worlds">
+      <article class="card">
+        <h3>🧙 JavaScript, the web wizard</h3>
+        <p>A programming language that tells a web page what to do when you click, type or scroll.</p>
+        <ul><li>Opens with a link</li><li>Great for quizzes and browser games</li><li>Start with just a computer and a browser</li></ul>
+      </article>
+      <article class="card two">
+        <h3>🧱 Flutter, the block builder</h3>
+        <p>A free toolkit from Google. You snap together blocks called widgets and write in a language called Dart.</p>
+        <ul><li>Lives behind an app icon</li><li>One set of code for Android and iPhone</li><li>Needs a little more setup</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="story">
+  <div class="wrap">
+    <h2>From first click to first app</h2>
+    <p>A website is like a park: anyone with the address can walk in. An app is like your own toy box: you bring it home and open it whenever you like.</p>
+    <p>Young builders can begin with simple web pages and learn how buttons, choices and loops work. When older learners or grown ups in Mumbai feel ready to go deeper into mobile apps, <a href="https://www.justacademy.co/course-detail/mumbai/flutter-training-in-mumbai" target="_blank" rel="noopener">Flutter training in Mumbai</a> is a useful next stop.</p>
+    <p>Still curious? Read the full story of <a href="https://justacademyjunior.com/blog/javascript-vs-flutter-understanding-the-difference-between-website-and-mobile-app-development" target="_blank" rel="noopener">website and mobile app development with JavaScript and Flutter</a>.</p>
+  </div>
+</section>
+
+<section class="wrap" id="ideas">
+  <h2>Things you could build</h2>
+  <div class="ideas">
+    <article class="idea"><b>🐶</b><h3>Pet quiz website</h3><p>Ask your family who knows your pet best. Built with JavaScript.</p></article>
+    <article class="idea"><b>🎒</b><h3>School bag app</h3><p>Tick off books and bottle before you leave. Built with Flutter.</p></article>
+    <article class="idea"><b>🎲</b><h3>Number guessing game</h3><p>Too high or too low? A perfect first web game.</p></article>
+    <article class="idea"><b>🌱</b><h3>Plant buddy app</h3><p>Keep track of which plant is thirsty today.</p></article>
+  </div>
+</section>
+
+<section class="white" id="quiz">
+  <div class="wrap quiz">
+    <h2>Which builder are you?</h2>
+    <p id="q" aria-live="polite"></p>
+    <div class="row" id="answers"></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot">
+      <div>
+        <h3>Ready, set, code!</h3>
+        <p>Every big app began with one small idea. Bring yours.</p>
+        <p style="margin-top:18px"><a class="btn pink" style="display:inline-block" href="https://justacademyjunior.com/contact" target="_blank" rel="noopener">Enroll now</a></p>
+      </div>
+      <div>
+        <h3>Learn</h3>
+        <a href="https://justacademyjunior.com/free-demo" target="_blank" rel="noopener">Free demo class</a>
+        <a href="https://justacademyjunior.com/courses/web-development" target="_blank" rel="noopener">Web development course</a>
+        <a href="https://www.justacademy.co/course-detail/mumbai/flutter-training-in-mumbai" target="_blank" rel="noopener">Flutter training in Mumbai</a>
+      </div>
+      <div>
+        <h3>Explore</h3>
+        <a href="https://justacademyjunior.com/blog/javascript-vs-flutter-understanding-the-difference-between-website-and-mobile-app-development" target="_blank" rel="noopener">JavaScript vs Flutter blog</a>
+        <a href="https://justacademyjunior.com/contact" target="_blank" rel="noopener">Contact us</a>
+      </div>
+    </div>
+    <small>Made for curious kids and their grown ups. JustAcademy Junior</small>
+  </div>
+</footer>
+
+<script>
+const $ = id => document.getElementById(id);
+let stars = 1, isApp = false;
+const code = {
+  web: '// JavaScript\nbutton.onclick = () => {\n  stars++;\n  label.textContent = "⭐".repeat(stars);\n};',
+  app: '// Flutter (Dart)\nonPressed: () {\n  setState(() {\n    stars++;\n  });\n}'
+};
+function show(app){
+  isApp = app;
+  $('screen').classList.toggle('app', app);
+  $('bar').textContent = app ? '9:41  🔋' : 'www.my-star-jar.example';
+  $('code').textContent = app ? code.app : code.web;
+  $('webBtn').setAttribute('aria-pressed', !app);
+  $('appBtn').setAttribute('aria-pressed', app);
+}
+$('webBtn').onclick = () => show(false);
+$('appBtn').onclick = () => show(true);
+$('add').onclick = () => { stars = stars % 12 + 1; $('stars').textContent = '⭐'.repeat(stars); };
+show(isApp);
+
+const questions = [
+  ['How should friends open your creation?', 'With a link', 'With an icon on a phone'],
+  ['What sounds more fun?', 'A quiz page for everyone', 'A daily helper in my pocket'],
+  ['How do you like to start?', 'Right away in a browser', 'I can set up tools first']
+];
+let step = 0, app = 0;
+function button(text, action){
+  const b = document.createElement('button');
+  b.className = 'btn'; b.textContent = text; b.onclick = action;
+  $('answers').appendChild(b);
+}
+function ask(){
+  $('answers').innerHTML = '';
+  if (step < questions.length){
+    const [q, a, b] = questions[step];
+    $('q').textContent = q;
+    button(a, () => { step++; ask(); });
+    button(b, () => { step++; app++; ask(); });
+    return;
+  }
+  $('q').textContent = app >= 2
+    ? '📱 You are an App Explorer! Try Flutter once you know the coding basics.'
+    : '🌐 You are a Web Wizard! Start with HTML, CSS and JavaScript.';
+  button('Play again', () => { step = 0; app = 0; ask(); });
+  const link = document.createElement('a');
+  link.className = 'btn pink';
+  link.href = 'https://justacademyjunior.com/free-demo';
+  link.target = '_blank'; link.rel = 'noopener';
+  link.textContent = 'Try a free demo';
+  $('answers').appendChild(link);
+}
+ask();
+</script>
+</body>
+</html>
